@@ -1,0 +1,5 @@
+region             = "eu-west-3"
+project            = "ucp"
+alert_email        = "vous@example.com"
+desired_count      = 2
+single_nat_gateway = true
