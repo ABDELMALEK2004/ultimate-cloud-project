@@ -19,7 +19,7 @@ infra/main/       VPC, ALB, WAF, ECS Fargate, ECR, KMS, Secrets Manager, GuardDu
 ## Déploiement
 1. **Bootstrap (local, une fois)**
    ```bash
-   make bootstrap GITHUB_REPO=<votre-user>/ultimate-cloud-project
+   make bootstrap GITHUB_REPO=ABDELMALEK2004/ultimate-cloud-project
    ```
 2. **Variables GitHub** (Settings → Secrets and variables → Actions → *Variables*) :
    `AWS_REGION`, `TF_STATE_BUCKET`, `TF_LOCK_TABLE`, `PLAN_ROLE_ARN`, `DEPLOY_ROLE_ARN`, `ALERT_EMAIL`
